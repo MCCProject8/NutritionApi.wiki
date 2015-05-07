@@ -10,3 +10,6 @@
 
 
 If time allows create the MCC Snake Game - Eats food Objects ie. Burgers, Fried, Pickles, Potatoes... 
+
+``COLORS: #feda35 - Yellow, #005dab - Blue``
+
